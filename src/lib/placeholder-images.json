@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "calculus-book",
+      "description": "A textbook for calculus",
+      "imageUrl": "https://images.unsplash.com/photo-1581019055756-93b5361f9536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxib29rJTIwY2FsY3VsdXN8ZW58MHx8fHwxNzYyNTA5NTA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book calculus"
+    },
+    {
+      "id": "biology-notes",
+      "description": "Handwritten notes for a biology class",
+      "imageUrl": "https://images.unsplash.com/photo-1611473444663-dcd81eb16e66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxub3RlYm9vayUyMG5vdGVzfGVufDB8fHx8MTc2MjUwOTUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "notebook notes"
+    },
+    {
+      "id": "lab-coat",
+      "description": "A white lab coat for chemistry labs",
+      "imageUrl": "https://images.unsplash.com/photo-1581093449818-2655b2467fd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYWIlMjBjb2F0fGVufDB8fHx8MTc2MjUwNjQwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lab coat"
+    },
+    {
+      "id": "history-textbook",
+      "description": "A textbook on world history",
+      "imageUrl": "https://images.unsplash.com/photo-1632038585992-fecf8a0cf59d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib29rJTIwaGlzdG9yeXxlbnwwfHx8fDE3NjI1MDk1MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book history"
+    },
+    {
+      "id": "psychology-guide",
+      "description": "A study guide for an introductory psychology course",
+      "imageUrl": "https://images.unsplash.com/photo-1758728928968-be79a6fdf89e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib29rJTIwZ3VpZGV8ZW58MHx8fHwxNzYyNTA5NTA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book guide"
+    },
+    {
+      "id": "art-supplies",
+      "description": "A set of brushes and paints for a studio art class",
+      "imageUrl": "https://images.unsplash.com/photo-1658301720419-d1c963f7993b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcnQlMjBzdXBwbGllc3xlbnwwfHx8fDE3NjI0OTQyNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art supplies"
+    },
+    {
+      "id": "laptop-charger",
+      "description": "A universal laptop charger",
+      "imageUrl": "https://images.unsplash.com/photo-1727885796960-70a0adfe40ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYXB0b3AlMjBjaGFyZ2VyfGVufDB8fHx8MTc2MjUwOTUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop charger"
+    },
+    {
+      "id": "economics-slides",
+      "description": "Printed slides from an economics lecture",
+      "imageUrl": "https://images.unsplash.com/photo-1625465296555-5491cb136ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYXBlciUyMHNsaWRlc3xlbnwwfHx8fDE3NjI1MDk1MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paper slides"
+    }
+  ]
 }
